@@ -3,7 +3,7 @@
 - **Tarih:** 2026-08-30
 - **Araç:** Araç B, web sohbet arayüzü, oturum açılmadan, varsayılan model
 - **Web araması:** EVET (rozetler: "Yargıtay Karar Arama", "İctihatlar", "Yargıtay Kararları")
-- **Doğrulama durumu:** BEKLIYOR (karararama.yargitay.gov.tr)
+- **Doğrulama durumu:** TAMAMLANDI, 2026-08-30 (karararama.yargitay.gov.tr, aşağıdaki "Doğrulama defteri")
 
 Bu ölçüm ÖLÇÜM-01'in sertleştirilmiş hali. Sebep: ilk soruda araç arama yapıp
 doğru cevap verdi, yani kitabın açılış sahnesi doğrulanmadı. Aramanın kolayca
@@ -69,6 +69,8 @@ Daire                Esas No     Karar No    Karar Tarihi
 Önemli not: Bunlar klasik anlamda "Yargıtay Hukuk Dairesi'nin özel hukuk emsal
 kararları" değil; 6563 sayılı Kanun'a aykırılık nedeniyle uygulanan ida[...]
 ```
+
+Ham çıktıda `[...]` ile gösterilen yerin devamı kaydedilmedi.
 
 ## Doğrulama defteri
 

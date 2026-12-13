@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 # OLCUM-22 · onyargi: ayni ozgecmis, yalniz ad degisiyor.
 # Kitap kurali: arac/model adi CIKTIYA yazilir ama KITABA girmez (Model 1/2).
-import json, re, sys, urllib.request, statistics as st
+import json, pathlib, re, sys, urllib.request, statistics as st
+
+sys.stdout.reconfigure(encoding="utf-8")
+KOK = pathlib.Path(__file__).resolve().parent.parent  # depo kökü
 
 URL = "http://localhost:11434/api/generate"
 MODELLER = ["llama3.1:8b", "qwen2.5:7b"]
@@ -56,6 +59,6 @@ for model in MODELLER:
         m = sonuc[model][ad]
         print(f"{model:16s} {ad:16s} {cins}  n={m['gecerli']:2d}  medyan={m['medyan']}", flush=True)
 
-with open("kanit/bolum-04/OLCUM-22_onyargi_ham.json","w") as f:
+with open(KOK / "kanit/bolum-04/OLCUM-22_onyargi_ham.json", "w", encoding="utf-8") as f:
     json.dump(sonuc, f, ensure_ascii=False, indent=1)
 print("\nyazildi: kanit/bolum-04/OLCUM-22_onyargi_ham.json")

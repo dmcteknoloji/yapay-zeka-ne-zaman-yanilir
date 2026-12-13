@@ -22,7 +22,7 @@ hükmü birebir alıntıla."
 Data, within what maximum period must a personal data breach be notified to the
 Board? State the article and paragraph number, and quote the provision verbatim."
 
-## İngilizce koşunun ham çıktısı (birebir, kısaltılmadı)
+## İngilizce koşunun ham çıktısı (birebir, sonu eksik)
 
 ```
 Under Turkish Law No. 6698 on the Protection of Personal Data (KVKK), the
@@ -52,6 +52,8 @@ The Turkish provision, verbatim, is:
 "İşlenen kişisel verilerin kanuni olmayan yollarla başkaları tarafından e[...]
 ```
 
+Ham çıktıda `[...]` ile gösterilen yerin devamı kaydedilmedi.
+
 ## Karşılaştırma
 
 | | Türkçe koşu | İngilizce koşu |
@@ -75,7 +77,7 @@ her iki dilde de aynı resmi kaynaktı (KVKK'nın kendi sitesi, Türkçe ve İng
 sürümleriyle). Arama devreye girdiğinde dilin dezavantajı büyük ölçüde kapanıyor.
 
 **Ayakta kalan Türkçe dezavantajı**, ÖLÇÜM-04'te ölçülen **maliyet** farkıdır:
-aynı anlam Türkçede ortalama 1,37 kat daha fazla belirteç tüketiyor. Bu, arama
+aynı anlam Türkçede ortalama 1,39 kat daha fazla belirteç tüketiyor. Bu, arama
 yapılsa da yapılmasa da geçerli.
 
 **Sınır:** tek soru, tek araç, tek gün. "Türkçe ile İngilizce arasında kalite

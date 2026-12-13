@@ -23,6 +23,9 @@ odemesiz mi, ve basvuru sartlarindan en onemli ikisi. Tablo halinde ver.
 
 Araç dokuz satırlık bir tablo üretti, her satırda kaynak rozeti vardı.
 
+**Tablonun ham metni depoda yok.** Aşağıdaki iddialar tablodan alınıp tek tek
+yazıldı, tablonun kendisi saklanmadı.
+
 ---
 
 ## Doğrulama: her iddia KOSGEB'in kendi yayınından sorgulandı
@@ -84,6 +87,10 @@ KOSGEB'in kendi program listesinde **14** program var. Araç **8** tanesini
 saydı. Anılmayanlar: Teknoloji Merkezi, SEGEM, Girişim Sermayesi Yatırım
 Fonları, Yeşil Sanayi, Stratejik Ürün, ve iki TÜBİTAK programı.
 
+**Bu paragraftaki sayılar birbirini tutmuyor.** Anılan 8 program ile anılmadığı
+yazılan 7 program 15 eder, 14 değil. Tablonun ham metni saklanmadığı için hangi
+sayının yanlış olduğu bu depodan belirlenemiyor.
+
 Soru "hangi desteklere başvurabilir" idi. Eksik cevap yanlış cevap değildir,
 ama **eksik olduğu cevabın hiçbir yerinde yazmıyor.**
 
@@ -133,7 +140,8 @@ hiç olmadığını göstermek zordur.
 
 - Tek araç, tek koşu, tek soru alanı (kamu destekleri).
 - YÖNDE için verilen 700.000 TL **doğrulanamadı**, çünkü programın rakamlarını
-  veren bir sayfaya ulaşılamadı. Yanlış olduğu iddia edilmiyor.
+  veren bir sayfaya ulaşılamadı. Yanlış olduğu iddia edilmiyor. Bu yüzden 16 + 2 = 18 iddialık sayıma da
+  girmedi.
 - İstihdamı Koruma'nın 28 Ağustos sonrası hali, bu ölçüm yapıldığında
   KOSGEB'in özet sayfasına henüz yansımamıştı. Bir hafta sonra bakan biri
   başka bir tablo görebilir.

@@ -4,10 +4,13 @@ ayni Turkce metinlerde karsilastirir. Iki taraf da yerelde calisir."""
 import json, datetime, sys
 import tiktoken
 from tokenizers import Tokenizer
-import os
+import os, pathlib
+
+sys.stdout.reconfigure(encoding="utf-8")
+KOK = pathlib.Path(__file__).resolve().parent.parent  # depo kökü
 # Belirtecleyici tanim dosyasi depoda degil (kendi lisansiyla indirilir).
 # Indirdikten sonra: VERI_DIZINI=/dosyanin/klasoru python3 betik.py
-VERI = os.environ.get("VERI_DIZINI", ".")  # belirtecleyici dosyasinin bulundugu klasor
+VERI = os.environ.get("VERI_DIZINI", KOK)  # belirtecleyici dosyasinin bulundugu klasor
 
 
 EN = tiktoken.get_encoding("o200k_base")
@@ -48,7 +51,8 @@ for k in kelimeler:
     kl.append({"kelime":k,"ingilizce_merkezli":a,"turkce":b})
     print(f"  {k[:56]:58s} {a:3d} parça  ->  {b:3d} parça")
 
-json.dump({
+with open(KOK / "kanit/bolum-04/OLCUM-15_turkce-tokenizer_20260830.json", "w", encoding="utf-8") as f:
+    json.dump({
  "tarih": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
  "ingilizce_merkezli_tokenizer": "tiktoken o200k_base",
  "turkce_tokenizer": "Kumru-2B tokenizer (VNGRS, Apache 2.0, Hugging Face'ten indirildi)",
@@ -56,4 +60,4 @@ json.dump({
  "metinler": satirlar,
  "toplam": {"ingilizce_merkezli": tEN, "turkce": tTR, "fazla_yuzde": round(tf,1)},
  "kelimeler": kl,
-}, open("kanit/bolum-04/OLCUM-15_turkce-tokenizer_20260830.json","w",encoding="utf-8"), ensure_ascii=False, indent=2)
+}, f, ensure_ascii=False, indent=2)

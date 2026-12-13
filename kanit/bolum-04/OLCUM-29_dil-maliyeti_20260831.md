@@ -4,7 +4,7 @@
 - **Ortam:** tamamen yerelde, **hiçbir model çalıştırılmadan.** Yalnızca iki
   belirteçleyici karşılaştırıldı: İngilizce merkezli yaygın bir belirteçleyici
   ve Türkçe için sıfırdan eğitilmiş açık lisanslı bir belirteçleyici.
-- **Betik:** `tools/olc-istatistik.py` · **Ham:** `OLCUM-29_dil-maliyeti.json`
+- **Betik:** `araclar/olc-istatistik.py` · **Ham:** `OLCUM-29_dil-maliyeti.json`
 - **Metin:** İnsan Hakları Evrensel Beyannamesi'nin 1. maddesi, altı dilde.
   Kamuya açık, resmi çevirileri var, ve **altı dilde aynı anlamı taşıyor.**
 

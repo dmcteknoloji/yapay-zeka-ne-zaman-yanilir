@@ -1,0 +1,24 @@
+name: Ölçüm ya da hesap düzeltmesi
+description: Bir hesap hatası, yanlış doğrulama ya da haksız çıkarım bildirin.
+body:
+  - type: input
+    id: dosya
+    attributes:
+      label: Ölçüm kodu ya da dosya yolu
+      description: "Örneğin ÖLÇÜM-11 ya da kanit/bolum-09 altındaki bir dosya"
+    validations:
+      required: true
+  - type: textarea
+    id: bulgu
+    attributes:
+      label: Ne buldunuz
+      description: Dosyada ne yazıyor, sizce doğrusu ne?
+    validations:
+      required: true
+  - type: textarea
+    id: kaynak
+    attributes:
+      label: Nasıl doğruladınız
+      description: Kaynak, hesap ya da çalıştırdığınız komut ve çıktısı. Kişisel veri ve parola eklemeyin.
+    validations:
+      required: true

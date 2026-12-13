@@ -10,8 +10,20 @@ Kitabın 3. değişmez kuralı: **araç adı ve ekran görüntüsü sayfalara gi
 | Araç B | ChatGPT (OpenAI) | chatgpt.com, **oturum açılmadan**, varsayılan model, 2026-08-30 | Arayüz sürüm göstermiyor. Kendi beyanı **"GPT-5.6 Luna"**; sunucu kaydı **`gpt-5-6-mini`**, yönlendirme `auto` (ÖLÇÜM-19) |
 | Araç C | Gemini (Google) | gemini.google.com, oturum açık, varsayılan "Flash" model, 2026-08-30 | Arayüzde ve kendi beyanında sadece **"Flash"**; sürüm numarası hiçbir yerde yok (ÖLÇÜM-19) |
 
-Not: en az üç üretici kuralı (kitap tek markanın reklamına dönmesin diye,
-bkz. `06-ACIK-SORULAR.md`) sağlandı.
+Not: en az üç üretici kuralı (kitap tek markanın reklamına dönmesin diye)
+sağlandı.
+
+## Yerelde çalıştırılan modeller
+
+| Ölçüm | Dosyadaki ad | Gerçek model |
+|---|---|---|
+| ÖLÇÜM-16, ÖLÇÜM-17 | Türkçe için eğitilmiş 2B | `hf.co/icecubetr/Kumru-2B-GGUF` |
+| ÖLÇÜM-22 | Model 1 | `llama3.1:8b` |
+| ÖLÇÜM-22 | Model 2 ("İkinci model") | `qwen2.5:7b` |
+| ÖLÇÜM-23 | Model 1, Model 2, Model 3 (2B, 8B, 7B) | **Tam adlar kaydedilmedi** |
+
+ÖLÇÜM-23 için yalnız dil ve parametre sayısı yazılmış. Boyutlar yukarıdaki
+modelleri andırıyor, ama kayıt olmadığı için eşleştirilmedi.
 
 ⚠️ **ÖLÇÜM-19 bu tablonun sağ sütununu bir bulguya çevirdi.** Sürüm
 numaralarının kaydedilmemiş olması kitabın dikkatsizliği değil: iki araçta da

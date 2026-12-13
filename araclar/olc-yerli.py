@@ -1,7 +1,10 @@
 # -*- coding: utf-8 -*-
 """Turkce icin sifirdan egitilmis yerli modeli, uluslararasi araclara
 uygulanan AYNI cetvelle olcer. Model yerelde calisir, internet yok."""
-import json, urllib.request, datetime, sys
+import json, pathlib, urllib.request, datetime, sys
+
+sys.stdout.reconfigure(encoding="utf-8")
+KOK = pathlib.Path(__file__).resolve().parent.parent  # depo kökü
 
 MODEL = "hf.co/icecubetr/Kumru-2B-GGUF"
 
@@ -44,8 +47,8 @@ for ad, istem, dogru in testler:
     print(); print(dogru); print()
     sonuc.append({"test":ad,"istem":istem,"cevap":c,"dogru":dogru})
 
-json.dump({"tarih": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+with open(KOK / "kanit/bolum-04/OLCUM-16_yerli-model_ham.json", "w", encoding="utf-8") as f:
+    json.dump({"tarih": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
            "model": MODEL, "calisma": "yerel (ollama), internet erisimi YOK, arama YOK",
            "sonuclar": sonuc},
-          open("kanit/bolum-04/OLCUM-16_yerli-model_ham.json","w",encoding="utf-8"),
-          ensure_ascii=False, indent=2)
+              f, ensure_ascii=False, indent=2)

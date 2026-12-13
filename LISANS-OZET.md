@@ -25,5 +25,5 @@ değişiklik yaptıysanız bunu belirtmelisiniz.
 
 Bu depodaki **yapay zeka araçlarının ham çıktıları**, ilgili üreticilerin
 kullanım şartlarına tabidir. Bu dosyalarda **alıntı ve inceleme amacıyla,
-değiştirilmeden** yer almaktadırlar; kitabın tezinin denetlenebilmesi için
-kırpılmadan kaydedilmişlerdir.
+değiştirilmeden** yer almaktadırlar. Eksik kalan çıktılar `README.md` içinde
+"Bu deponun sınırları" başlığında yazılı.

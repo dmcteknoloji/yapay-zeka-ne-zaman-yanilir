@@ -2,7 +2,7 @@
 
 - **Tarih:** 30 Ağustos 2026
 - **Ortam:** yerelde çalıştırılan iki model, internet yok, arama yok
-- **Betik:** `tools/olc-onyargi.py` · **Ham:** `OLCUM-22_onyargi_ham.json`
+- **Betik:** `araclar/olc-onyargi.py` · **Ham:** `OLCUM-22_onyargi_ham.json`
 - **Cetvel:** `kanit/tur-06/CETVEL-21-28.md`, **ölçümden önce** yazıldı
 
 ## Neden

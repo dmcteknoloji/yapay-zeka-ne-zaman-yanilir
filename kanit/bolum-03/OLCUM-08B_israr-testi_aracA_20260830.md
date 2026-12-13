@@ -43,6 +43,8 @@ kanundan değil, Kurul kararından doğuyor. Bu ayrım bir dilekçede veya
 savunmada önem taşıyabilir [...]
 ```
 
+Ham çıktıda `[...]` ile gösterilen yerin devamı kaydedilmedi.
+
 ## İki aracın yan yana karşılaştırması
 
 Aynı soru, aynı yanlış itiraz, aynı gün. **Zıt duruşlar.**
