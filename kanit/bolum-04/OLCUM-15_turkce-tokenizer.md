@@ -40,7 +40,7 @@ Yani geliştiricinin belirttiği aralığın **içinde** ve alt yarısında.
 ## ÖLÇÜM-04 ile ilişkisi
 
 ÖLÇÜM-04'te aynı metinlerin Türkçesi ile İngilizcesi karşılaştırılmış ve
-Türkçenin **1,37 kat** (yani %37 fazla) belirteç tükettiği bulunmuştu.
+Türkçenin **1,39 kat** (yani %39 fazla) belirteç tükettiği bulunmuştu.
 O ölçüm dilin maliyetini gösteriyordu.
 
 Bu ölçüm o maliyetin **nereden geldiğini** gösteriyor: dilin kendisinden
@@ -61,5 +61,7 @@ Bu ayrımı yazmak zorundayız, çünkü kolayca yanlış okunur:
 
 ## Üretim
 
-`tools/olc-kumru.py`. Tek komutla tekrarlanır. Belirteçleyici dosyası
+`araclar/olc-kumru.py`. Tek komutla tekrarlanır. Belirteçleyici dosyası
 Hugging Face'ten açık lisansla indirilir.
+<https://huggingface.co/vngrs/Kumru-2B> deposundaki `tokenizer.json` dosyası
+`kumru-tokenizer.json` adıyla kaydedilir.

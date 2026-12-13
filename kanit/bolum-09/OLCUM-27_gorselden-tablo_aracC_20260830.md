@@ -47,5 +47,9 @@ görselden okundu ve doğru toplandı.
 duruyor, gölge yok, el yazısı yok, tarayıcı bozulması yok, sütunlar birbirine
 girmiyor. Gerçek hayatta okurun eline gelen fatura fotoğrafı böyle değildir.
 
+**Görsel dosyası depoda yok.** `tablo27.png` saklanmadı. Aynı görselle tekrar
+yapılamaz. Tablonun metni `tablo.txt` dosyasında duruyor, oradan yeni bir ekran
+görüntüsü almak gerekir.
+
 **Açık kalan:** eğik çekilmiş, gölgeli, buruşuk ya da elle doldurulmuş bir
 belge ölçülmedi. Bir sonraki turun işi.

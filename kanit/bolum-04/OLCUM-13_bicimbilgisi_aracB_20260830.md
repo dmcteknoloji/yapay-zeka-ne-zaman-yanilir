@@ -60,7 +60,7 @@ Bu, kitabın **ikinci** başarısız TR/EN kalite denemesidir. Birincisi
 devrede değildi ve yine fark çıkmadı.
 
 Yani kitabın 4. bölümünde şu ana kadar ölçülebilen tek Türkçe dezavantajı
-**maliyet**tir (ÖLÇÜM-04: 1,37 kat daha fazla belirteç). **Kalite tarafında,
+**maliyet**tir (ÖLÇÜM-04: 1,39 kat daha fazla belirteç). **Kalite tarafında,
 bu kitabın kurabildiği iki testte de fark bulunamadı.**
 
 Bu, Türkiye'de yaygın olan "Türkçe sorunca kötü cevap alırsın" kanısını

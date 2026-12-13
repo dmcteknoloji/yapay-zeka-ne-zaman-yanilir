@@ -1,7 +1,10 @@
 # -*- coding: utf-8 -*-
 """Ayni metnin Turkce ve Ingilizce hallerinin kac belirtece bolundugunu olcer.
-Gercek tokenizer kullanir (tiktoken, o200k_base). Sonuc kanit/bolum-02/ altina yazilir."""
+Gercek tokenizer kullanir (tiktoken, o200k_base). Sonuç ekrana (stdout) basılır, dosyaya
+yazılmaz. Yayımlanan çıktının dosyası kanit/bolum-02/OLCUM-04_belirtec_20260830.json"""
 import tiktoken, json, datetime, sys
+
+sys.stdout.reconfigure(encoding="utf-8")
 
 enc = tiktoken.get_encoding("o200k_base")
 
@@ -33,7 +36,6 @@ ciftler = [
     },
 ]
 
-satirlar = []
 toplam_tr = toplam_en = 0
 for c in ciftler:
     ttr = enc.encode(c["tr"]); ten = enc.encode(c["en"])

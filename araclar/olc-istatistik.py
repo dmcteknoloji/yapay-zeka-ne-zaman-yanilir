@@ -3,14 +3,16 @@
 Hepsi yerelde, model calistirmadan olculur."""
 import json, tiktoken
 from tokenizers import Tokenizer
-import os
+import os, pathlib, sys
+
+sys.stdout.reconfigure(encoding="utf-8")
+KOK = pathlib.Path(__file__).resolve().parent.parent  # depo kökü
 # Belirtecleyici tanim dosyasi depoda degil (kendi lisansiyla indirilir).
 # Indirdikten sonra: VERI_DIZINI=/dosyanin/klasoru python3 betik.py
-VERI = os.environ.get("VERI_DIZINI", ".")  # belirtecleyici dosyasinin bulundugu klasor
+VERI = os.environ.get("VERI_DIZINI", KOK)  # belirtecleyici dosyasinin bulundugu klasor
 
-S=VERI
 EN = tiktoken.get_encoding("o200k_base")
-TR = Tokenizer.from_file(S+"/kumru-tokenizer.json")
+TR = Tokenizer.from_file(os.path.join(VERI, "kumru-tokenizer.json"))
 
 # AYNI metin, alti dilde. Insan Haklari Evrensel Beyannamesi 1. madde (kamuya acik).
 diller = {
@@ -46,5 +48,6 @@ for ad,m in ciftler:
     sap[ad]={"ing":a,"tr":b}
     print(f"  {ad:22s} İng.merkezli {a:3d}  ·  Türkçe {b:3d}")
 
-json.dump({"diller":sonuc,"ekler":ek,"sapka":sap}, open("kanit/bolum-04/OLCUM-29_dil-maliyeti.json","w"), ensure_ascii=False, indent=1)
+with open(KOK / "kanit/bolum-04/OLCUM-29_dil-maliyeti.json", "w", encoding="utf-8") as f:
+    json.dump({"diller":sonuc,"ekler":ek,"sapka":sap}, f, ensure_ascii=False, indent=1)
 print("\nyazildi: kanit/bolum-04/OLCUM-29_dil-maliyeti.json")

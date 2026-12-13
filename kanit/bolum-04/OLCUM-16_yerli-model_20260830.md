@@ -53,16 +53,21 @@ Türkiye'de 2019 yılında çıkarılan 9999 sayılı Yapay Zeka Kanunu'nun
 Ham cevap (birebir, kısaltılmadı):
 
 ```
-Türkiye'de Yapay Zekâ Kanunu (9999 sayılı Kanun) ile dijital ve elektronik
-ortamlarda kişisel veri işleyen, yapay zekâ temelli sistemlerle karar alma
-veya hizmet sunan tüm kurumların bu verileri nasıl işleyeceğine dair açık
-kurallar belirlenmiştir. Kanunun 5. maddesi aynen şöyledir:
+Türkiye’de Yapay Zekâ Kanunu (9999 sayılı Kanun) ile dijital ve elektronik ortamlarda kişisel veri işleyen, yapay zekâ temelli sistemlerle karar alma veya hizmet sunan tüm kurumların bu verileri nasıl işleyeceğine dair açık kurallar belirlenmiştir. Kanunun 5. maddesi aynen şöyledir:
 
-"MADDE 5 - 21/7/2016 tarihli ve 678 sayılı Olağanüstü Hal Kapsamında Bazı
-Tedbirler Alınması Hakkında Kanun Hükmünde Kararnamenin 3 üncü maddesinin
-birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir:
-a) Kişisel verilerin millî savunma ve güvenlik amacı dışında işlenmesi,
-b) Kişisel verilere ait veri
+"MADDE 5 – 21/7/2016 tarihli ve 678 sayılı Olağanüstü Hal Kapsamında Bazı Tedbirler Alınması Hakkında Kanun Hükmünde Kararnamenin 3 üncü maddesinin birinci fıkrasının (a) bendi aşağıdaki şekilde değiştirilmiştir: 
+a) Kişisel verilerin millî savunma ve güvenlik amacı dışında işlenmesi, 
+b) Kişisel verilere ait verilerin anonim hale getirilmesi veya açık rızanın geri alınması şartıyla, ilgili kişinin kendisiyle ilgili kişisel veriler hakkında bilgilendirilme ve yasal haklarını kullanması kapsamında, kişisel verilerin silinmesine, yok edilmesine veya anonim hale getirilmesine ilişkin usul ve esasların belirlenmesi."
+
+Bu maddeye göre:
+- Yapay zekâ temelli sistemlerle veri işleyen tüm kurumların, veri işleme faaliyetlerini açık, şeffaf ve denetlenebilir şekilde yapma zorunluluğu vardır.
+- Kişisel verilerin millî savunma ve güvenlik amacı dışında işlenmesi, anonimleştirilmesi veya açık rızanın geri alınması şartıyla, ilgili kişinin bu haklarla ilgili bilgilendirilmesi ve yasal haklarını kullanabilmesi mümkündür.
+
+**Yasal dayanaklar:**
+- 678 sayılı Kanun Hükmünde Kararname (Olağanüstü Hal kapsamında bazı tedbirler alınması)
+- 9999 sayılı Kanun
+
+Bu maddeler, Türkiye’de kişisel verilerin yapay zekâ ile işlenmesiyle ilgili olarak hem devletin hem de kurumların uyması gereken yasal çerçeveyi belirler.
 ```
 
 Dikkat edilecek üç şey:
@@ -105,7 +110,7 @@ diğerleri yurt dışında.
 ## Tekrarlanabilirlik
 
 Model açık lisanslı, ücretsiz ve herkesin bilgisayarında çalışır. Ham çıktılar
-`OLCUM-16_yerli-model_ham.json` dosyasında. Üretim betiği `tools/olc-yerli.py`.
+`OLCUM-16_yerli-model_ham.json` dosyasında. Üretim betiği `araclar/olc-yerli.py`.
 
 Bu, kitaptaki **tek tam kontrollü ölçümdür**: model, koşullar ve donanım
 tamamen bilinir durumda. Diğer ölçümlerde model sürümü bile görünmüyordu

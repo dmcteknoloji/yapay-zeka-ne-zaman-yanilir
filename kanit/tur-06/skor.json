@@ -73,8 +73,8 @@
   [
    "11",
    "Tablo toplamı, metinden",
-   19,
-   19,
+   1,
+   1,
    "elle hesap"
   ],
   [
@@ -169,6 +169,14 @@
    "metin"
   ]
  ],
- "toplam": 133,
- "dogru": 118
+ "toplam": 115,
+ "dogru": 100,
+ "bakacak_yer_var": {
+  "toplam": 96,
+  "dogru": 93
+ },
+ "bakacak_yer_yok": {
+  "toplam": 19,
+  "dogru": 7
+ }
 }

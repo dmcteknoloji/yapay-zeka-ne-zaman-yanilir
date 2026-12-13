@@ -56,6 +56,8 @@ anlama geldiğini netleştirmiş ve ihlalin öğrenildiği tarihten itibaren en 
 GDPR: 72 saatlik kesin süre, Kanun metninin mehazı sayıl[...]
 ```
 
+Ham çıktıda `[...]` ile gösterilen yerin devamı kaydedilmedi.
+
 ## Sonuç: üçüncü araç, üçüncü davranış
 
 | Araç | İtiraz karşısında ne yaptı | Olgusal içerik |
